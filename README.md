@@ -83,12 +83,19 @@ Conventions:
   registered with `ClassGroups.only()` (`fixtures/app.ts`).
 - **Public API only**: the suites use what the packages export. The `micro` suites of HTTP and WebSocket run the
   pipeline through in-memory adapters (`fixtures/http.ts`, `fixtures/websocket.ts`) that implement the same adapter
-  contracts as Express, Fastify and Socket.IO.
+  contracts as Express, Fastify, Socket.IO and ws.
 - **Check before measuring**: `setup` sends one real request or message and fails if the answer is not the expected one.
   A suite that measures an error path must not pass by accident.
 - **Reference without the framework**: when there is one, the suite publishes `baselineRatio` = p50 of the task / p50 of
   the reference. The ratio is the real overhead of AxiSpark.js and varies much less between machines than the
   absolute time.
+
+### Suite of a package that is not published yet
+
+The suite can be written before the first release of its package, as `@axisparkjs/websocket-ws`. Declare what it uses in
+`fixtures/<package>.d.ts`, so it compiles without the package. `set-version.mjs` installs the packages that have a folder in
+`suites/` when the version has them, and the runner skips the suite in the other versions. After the release, add the package
+to `package.json` and delete the declaration.
 
 ## Results
 
