@@ -42,9 +42,6 @@ ResultProcessor.registerResult(ExecutionTransport.Other, new BenchResultResolver
 /** Parameter decorator with the input of the execution. */
 export const Input = () => Parameter(INPUT);
 
-/** The signal of the executions: required since 1.7.0, and never aborted, so it adds no work to the measured path. */
-const NEVER_ABORTED = new AbortController().signal;
-
 export class BenchExecutor {
     private constructor(
         private readonly engine: ExecutionEngine,
@@ -62,7 +59,8 @@ export class BenchExecutor {
             propertyKey,
             transport: ExecutionTransport.Other,
             scopedContainer: this.container.createScopedContainer(),
-            signal: NEVER_ABORTED,
+            // Without the signal of a transport, as the results of every version were measured: the engine creates its own.
+            signal: undefined as unknown as AbortSignal,
             input
         };
         await this.engine.execute(context);
