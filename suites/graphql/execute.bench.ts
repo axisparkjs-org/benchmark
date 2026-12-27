@@ -1,6 +1,6 @@
 import { execute, parse, type DocumentNode, type ExecutionResult, type GraphQLSchema } from 'graphql';
 import { GRAPHQL_SCHEMA, GraphQLOperationFactory, GraphQLPlugin, GraphQLPluginOptionsFactory } from '@axisparkjs/graphql';
-import { createApp } from '../../fixtures/app';
+import { createApp, newerPlugin } from '../../fixtures/app';
 import { expectData, QUERIES, rawSchema, SDL, USER_COUNT } from '../../fixtures/graphql-api';
 import { defineSuite } from '../../runner/define-suite';
 
@@ -28,7 +28,7 @@ export default defineSuite<Ctx>({
     baseline: { root: 'raw-root', nested: 'raw-nested' },
     setup: async () => {
         // init() loads the schema and sets the resolvers; the server only starts with run().
-        const app = createApp({ plugins: [[GraphQLPlugin, GraphQLPluginOptionsFactory.create({ schema: SDL })]] });
+        const app = createApp({ plugins: [newerPlugin(GraphQLPlugin, GraphQLPluginOptionsFactory.create({ schema: SDL }))] });
         await app.init();
         const ctx = {
             app,

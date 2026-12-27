@@ -5,7 +5,7 @@ import { createClient, type Client as WsClient } from 'graphql-ws';
 import { useServer } from 'graphql-ws/use/ws';
 import { WebSocket, WebSocketServer } from 'ws';
 import { GraphQLPlugin, GraphQLPluginOptionsFactory } from '@axisparkjs/graphql';
-import { createApp } from '../../fixtures/app';
+import { createApp, newerPlugin } from '../../fixtures/app';
 import { expectData, QUERIES, rawSchema, SDL, USER_COUNT } from '../../fixtures/graphql-api';
 import { freePort } from '../../fixtures/ports';
 import { defineSuite } from '../../runner/define-suite';
@@ -85,7 +85,7 @@ export default defineSuite<Ctx>({
     baseline: { 'query-root': 'raw-query-root', 'query-nested': 'raw-query-nested', subscription: 'raw-subscription' },
     setup: async () => {
         const port = await freePort();
-        const app = createApp({ plugins: [[GraphQLPlugin, GraphQLPluginOptionsFactory.create({ schema: SDL, path: PATH, port })]] });
+        const app = createApp({ plugins: [newerPlugin(GraphQLPlugin, GraphQLPluginOptionsFactory.create({ schema: SDL, path: PATH, port }))] });
         await app.init();
         await app.run();
         const rawPort = await freePort();
