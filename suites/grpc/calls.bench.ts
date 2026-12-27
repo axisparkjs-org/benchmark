@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { credentials, loadPackageDefinition, Server, ServerCredentials, type Client, type ServiceClientConstructor, type ServiceDefinition } from '@grpc/grpc-js';
 import { loadSync } from '@grpc/proto-loader';
 import { GrpcMethod, GrpcPlugin, GrpcPluginOptionsFactory, GrpcRequest, GrpcService, GrpcStream } from '@axisparkjs/grpc';
-import { createApp, newerPlugin } from '../../fixtures/app';
+import { createApp } from '../../fixtures/app';
 import { freePort } from '../../fixtures/ports';
 import { defineSuite } from '../../runner/define-suite';
 
@@ -140,7 +140,7 @@ export default defineSuite<Ctx>({
         const port = await freePort();
         const app = createApp({
             basePath: dir,
-            plugins: [newerPlugin(GrpcPlugin, GrpcPluginOptionsFactory.create({ protos: [{ file: 'items.proto' }], url: `127.0.0.1:${port}`, health: false }))]
+            plugins: [[GrpcPlugin, GrpcPluginOptionsFactory.create({ protos: [{ file: 'items.proto' }], url: `127.0.0.1:${port}`, health: false })]]
         });
         await app.init();
         await app.run();

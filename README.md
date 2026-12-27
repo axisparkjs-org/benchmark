@@ -95,12 +95,10 @@ Conventions:
 
 The suite can be written before the first release of its package. Declare what it uses in `fixtures/<package>.d.ts`, so it
 compiles without the package. `set-version.mjs` installs the packages that have a folder in `suites/` when the version has
-them, and the runner skips the suite in the other versions. After the release, add the package to `package.json` with the
-version of that release and delete the declaration.
-
-The other `@axisparkjs/*` packages of `package.json` stay in their version, so a package newer than them brings its own
-`@axisparkjs/core` while the suites compile. Register its plugin with `newerPlugin()` (`fixtures/app.ts`): the plugin and its
-options are the same at runtime, where every package has the version of the release.
+them, and the runner skips the suite in the other versions. After the release, add the package to `package.json`, move every
+`@axisparkjs/*` package and the libraries they share with the suites to that version, and delete the declaration: two
+versions of `@axisparkjs/core` do not share their plugins. The coverage check of the CI then asks for a suite of every package
+published in that version.
 
 ## Results
 

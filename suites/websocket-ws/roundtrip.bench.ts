@@ -2,7 +2,7 @@ import { once } from 'node:events';
 import { WebSocket as WsClient, WebSocketServer } from 'ws';
 import { WebSocket, WebSocketEvent, WebSocketPlugin, WsData } from '@axisparkjs/websocket';
 import { WsWebSocketPluginOptionsFactory } from '@axisparkjs/websocket-ws';
-import { createApp, newerPlugin } from '../../fixtures/app';
+import { createApp } from '../../fixtures/app';
 import { freePort } from '../../fixtures/ports';
 import { defineSuite } from '../../runner/define-suite';
 
@@ -68,7 +68,7 @@ export default defineSuite<Ctx>({
     baseline: 'raw-roundtrip',
     setup: async () => {
         const port = await freePort();
-        const app = createApp({ plugins: [newerPlugin(WebSocketPlugin, WsWebSocketPluginOptionsFactory.create({ useHttpPluginServer: false, port, path: PATH }))] });
+        const app = createApp({ plugins: [[WebSocketPlugin, WsWebSocketPluginOptionsFactory.create({ useHttpPluginServer: false, port, path: PATH })]] });
         await app.init();
         await app.run();
 

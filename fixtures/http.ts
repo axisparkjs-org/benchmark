@@ -68,12 +68,12 @@ export class MemoryResponse implements HttpResponse {
         this.committed = true;
     }
 
-    file(filePath: string): void {
+    async file(filePath: string): Promise<void> {
         this.body = filePath;
         this.committed = true;
     }
 
-    stream(stream: NodeJS.ReadableStream): void {
+    async stream(stream: NodeJS.ReadableStream): Promise<void> {
         this.body = stream;
         this.committed = true;
     }
