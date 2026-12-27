@@ -1,0 +1,3363 @@
+{
+  "schema": 1,
+  "axispark": {
+    "version": "1.7.0",
+    "tag": "v1.7.0",
+    "sha": "8bb01caa4c4d93fd11bd17067ab0652b024b1674"
+  },
+  "run": {
+    "id": "2026-12-27T13-14-34Z",
+    "benchSha": "c137275261f1fd1376d44c25a6845aeceb6d8ed9",
+    "kind": "release",
+    "configVersion": 1,
+    "repetitions": 3
+  },
+  "env": {
+    "fingerprint": "gh-ubuntu-24.04-4cpu",
+    "node": "24.22.3",
+    "v8": "13.6.233.17-node.63",
+    "os": "linux 7.0.0-1020-azure",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "cores": 4,
+    "memoryGb": 16,
+    "tinybench": "6.2.3",
+    "lockfileHash": "ef5eeb6d82f9841a5bd4bde9937f446f36a5ad9fd38436e827d621c017f97c7c"
+  },
+  "tasks": [
+    {
+      "id": "@axisparkjs/cli/cli.create@v1/help",
+      "package": "@axisparkjs/cli",
+      "suite": "cli.create",
+      "task": "help",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 111316903.531,
+        "p50": 105625989,
+        "p75": 113608185.75,
+        "p99": 152485804.75,
+        "mad": 2835847,
+        "rme": 2.927
+      },
+      "throughputOps": {
+        "mean": 9.081,
+        "p50": 9.467
+      },
+      "samples": 64,
+      "baselineRatio": 4.1382,
+      "baseline": "raw-node",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/cli/cli.create@v1/create-default",
+      "package": "@axisparkjs/cli",
+      "suite": "cli.create",
+      "task": "create-default",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 125687811.953,
+        "p50": 114295034.5,
+        "p75": 128612112.25,
+        "p99": 189341355.7,
+        "mad": 3949773,
+        "rme": 4.244
+      },
+      "throughputOps": {
+        "mean": 8.143,
+        "p50": 8.749
+      },
+      "samples": 64,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/cli/cli.create@v1/raw-node",
+      "package": "@axisparkjs/cli",
+      "suite": "cli.create",
+      "task": "raw-node",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 28132959.094,
+        "p50": 25568161,
+        "p75": 30164138.25,
+        "p99": 39571576.3,
+        "mad": 1663496,
+        "rme": 4.049
+      },
+      "throughputOps": {
+        "mean": 36.827,
+        "p50": 39.111
+      },
+      "samples": 64,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/common/common.metadata@v1/get-class",
+      "package": "@axisparkjs/common",
+      "suite": "common.metadata",
+      "task": "get-class",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 130.508,
+        "p50": 120,
+        "p75": 121,
+        "p99": 221,
+        "mad": 1,
+        "rme": 0.098
+      },
+      "throughputOps": {
+        "mean": 8149005.921,
+        "p50": 8333333.333
+      },
+      "samples": 7662392,
+      "baselineRatio": 1.1,
+      "baseline": "raw-get-class",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/common/common.metadata@v1/get-instance",
+      "package": "@axisparkjs/common",
+      "suite": "common.metadata",
+      "task": "get-instance",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 120.268,
+        "p50": 111,
+        "p75": 120,
+        "p99": 191,
+        "mad": 1,
+        "rme": 0.114
+      },
+      "throughputOps": {
+        "mean": 8536890.229,
+        "p50": 9009009.009
+      },
+      "samples": 8314774,
+      "baselineRatio": 1.1,
+      "baseline": "raw-get-class",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/common/common.metadata@v1/get-method",
+      "package": "@axisparkjs/common",
+      "suite": "common.metadata",
+      "task": "get-method",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 124.925,
+        "p50": 101,
+        "p75": 120,
+        "p99": 221,
+        "mad": 1,
+        "rme": 0.276
+      },
+      "throughputOps": {
+        "mean": 8401527.066,
+        "p50": 9900990.099
+      },
+      "samples": 8004815,
+      "baselineRatio": 1.1222,
+      "baseline": "raw-get-method",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/common/common.metadata@v1/has",
+      "package": "@axisparkjs/common",
+      "suite": "common.metadata",
+      "task": "has",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 90.536,
+        "p50": 80,
+        "p75": 81,
+        "p99": 140,
+        "mad": 0,
+        "rme": 0.131
+      },
+      "throughputOps": {
+        "mean": 12016609.04,
+        "p50": 12500000
+      },
+      "samples": 11045276,
+      "baselineRatio": 1.1429,
+      "baseline": "raw-has",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/common/common.metadata@v1/define",
+      "package": "@axisparkjs/common",
+      "suite": "common.metadata",
+      "task": "define",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 83.889,
+        "p50": 80,
+        "p75": 80,
+        "p99": 140,
+        "mad": 10,
+        "rme": 7.782
+      },
+      "throughputOps": {
+        "mean": 12608672.342,
+        "p50": 12500000
+      },
+      "samples": 11920551,
+      "baselineRatio": 1.3333,
+      "baseline": "raw-define",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/common/common.metadata@v1/raw-get-class",
+      "package": "@axisparkjs/common",
+      "suite": "common.metadata",
+      "task": "raw-get-class",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 123.072,
+        "p50": 100,
+        "p75": 150,
+        "p99": 221,
+        "mad": 1,
+        "rme": 0.241
+      },
+      "throughputOps": {
+        "mean": 8782363.528,
+        "p50": 10000000
+      },
+      "samples": 8125301,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/common/common.metadata@v1/raw-get-method",
+      "package": "@axisparkjs/common",
+      "suite": "common.metadata",
+      "task": "raw-get-method",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 91.958,
+        "p50": 90,
+        "p75": 90,
+        "p99": 141,
+        "mad": 1,
+        "rme": 0.102
+      },
+      "throughputOps": {
+        "mean": 11165338.94,
+        "p50": 11111111.111
+      },
+      "samples": 10874495,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/common/common.metadata@v1/raw-has",
+      "package": "@axisparkjs/common",
+      "suite": "common.metadata",
+      "task": "raw-has",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 82.656,
+        "p50": 70,
+        "p75": 90,
+        "p99": 140,
+        "mad": 1,
+        "rme": 0.299
+      },
+      "throughputOps": {
+        "mean": 13347885.644,
+        "p50": 14285714.286
+      },
+      "samples": 12098282,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/common/common.metadata@v1/raw-define",
+      "package": "@axisparkjs/common",
+      "suite": "common.metadata",
+      "task": "raw-define",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 68.432,
+        "p50": 60,
+        "p75": 70,
+        "p99": 110,
+        "mad": 0,
+        "rme": 1.212
+      },
+      "throughputOps": {
+        "mean": 15426606.629,
+        "p50": 16666666.667
+      },
+      "samples": 14613006,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/core/core.health@v1/check-all-10",
+      "package": "@axisparkjs/core",
+      "suite": "core.health",
+      "task": "check-all-10",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 16708.159,
+        "p50": 15603,
+        "p75": 15943,
+        "p99": 33814.6,
+        "mad": 300,
+        "rme": 0.495
+      },
+      "throughputOps": {
+        "mean": 62671.698,
+        "p50": 64090.239
+      },
+      "samples": 59851,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/core/core.health@v1/check-app-10",
+      "package": "@axisparkjs/core",
+      "suite": "core.health",
+      "task": "check-app-10",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 16904.222,
+        "p50": 15794,
+        "p75": 16184,
+        "p99": 34454.4,
+        "mad": 321,
+        "rme": 0.501
+      },
+      "throughputOps": {
+        "mean": 61828.239,
+        "p50": 63315.183
+      },
+      "samples": 59167,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/core/core.plugins@v1/register-order-10",
+      "package": "@axisparkjs/core",
+      "suite": "core.plugins",
+      "task": "register-order-10",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 38443.839,
+        "p50": 35242,
+        "p75": 36875,
+        "p99": 117967.8,
+        "mad": 691,
+        "rme": 0.428
+      },
+      "throughputOps": {
+        "mean": 26917.155,
+        "p50": 28375.234
+      },
+      "samples": 26012,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/core/core.plugins@v1/register-order-100",
+      "package": "@axisparkjs/core",
+      "suite": "core.plugins",
+      "task": "register-order-100",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 496653.45,
+        "p50": 443108.5,
+        "p75": 575496.75,
+        "p99": 934477.71,
+        "mad": 82453,
+        "rme": 1.404
+      },
+      "throughputOps": {
+        "mean": 2161.699,
+        "p50": 2256.784
+      },
+      "samples": 2014,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/core/core.plugins@v1/use-100",
+      "package": "@axisparkjs/core",
+      "suite": "core.plugins",
+      "task": "use-100",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 15638.743,
+        "p50": 14582,
+        "p75": 15052,
+        "p99": 31351.7,
+        "mad": 430,
+        "rme": 0.341
+      },
+      "throughputOps": {
+        "mean": 66576.309,
+        "p50": 68577.699
+      },
+      "samples": 63944,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.mongodb@v1/insert",
+      "package": "@axisparkjs/data",
+      "suite": "data.mongodb",
+      "task": "insert",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 364356.718,
+        "p50": 354565,
+        "p75": 376932,
+        "p99": 545227,
+        "mad": 21722,
+        "rme": 0.678
+      },
+      "throughputOps": {
+        "mean": 2793.446,
+        "p50": 2820.357
+      },
+      "samples": 2745,
+      "baselineRatio": 1.0037,
+      "baseline": "raw-insert",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.mongodb@v1/find-one-by-code",
+      "package": "@axisparkjs/data",
+      "suite": "data.mongodb",
+      "task": "find-one-by-code",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 382839.758,
+        "p50": 364740,
+        "p75": 383799,
+        "p99": 599855.37,
+        "mad": 19999.5,
+        "rme": 1.91
+      },
+      "throughputOps": {
+        "mean": 2725.258,
+        "p50": 2741.679
+      },
+      "samples": 2618,
+      "baselineRatio": 1.0123,
+      "baseline": "raw-find-one-by-code",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.mongodb@v1/raw-insert",
+      "package": "@axisparkjs/data",
+      "suite": "data.mongodb",
+      "task": "raw-insert",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 356020.723,
+        "p50": 348727,
+        "p75": 376188,
+        "p99": 505441.5,
+        "mad": 28137,
+        "rme": 0.603
+      },
+      "throughputOps": {
+        "mean": 2849.974,
+        "p50": 2867.573
+      },
+      "samples": 2809,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.mongodb@v1/raw-find-one-by-code",
+      "package": "@axisparkjs/data",
+      "suite": "data.mongodb",
+      "task": "raw-find-one-by-code",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 380680.82,
+        "p50": 360313,
+        "p75": 379222,
+        "p99": 961279.45,
+        "mad": 23382,
+        "rme": 2.109
+      },
+      "throughputOps": {
+        "mean": 2752.314,
+        "p50": 2775.365
+      },
+      "samples": 2627,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.mysql@v1/insert",
+      "package": "@axisparkjs/data",
+      "suite": "data.mysql",
+      "task": "insert",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 4240261.668,
+        "p50": 1614877,
+        "p75": 2213629,
+        "p99": 95777191.4,
+        "mad": 358891,
+        "rme": 47.084
+      },
+      "throughputOps": {
+        "mean": 572.595,
+        "p50": 619.246
+      },
+      "samples": 256,
+      "baselineRatio": 0.8568,
+      "baseline": "raw-insert",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.mysql@v1/find-one-by-code",
+      "package": "@axisparkjs/data",
+      "suite": "data.mysql",
+      "task": "find-one-by-code",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 380332.331,
+        "p50": 348902,
+        "p75": 407741.5,
+        "p99": 886009.27,
+        "mad": 46674,
+        "rme": 1.476
+      },
+      "throughputOps": {
+        "mean": 2819.967,
+        "p50": 2866.134
+      },
+      "samples": 2630,
+      "baselineRatio": 0.9847,
+      "baseline": "raw-find-one-by-code",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.mysql@v1/raw-insert",
+      "package": "@axisparkjs/data",
+      "suite": "data.mysql",
+      "task": "raw-insert",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 4359791.53,
+        "p50": 2026609,
+        "p75": 2690515.25,
+        "p99": 46500306.75,
+        "mad": 521041.5,
+        "rme": 26.242
+      },
+      "throughputOps": {
+        "mean": 481.698,
+        "p50": 493.436
+      },
+      "samples": 232,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.mysql@v1/raw-find-one-by-code",
+      "package": "@axisparkjs/data",
+      "suite": "data.mysql",
+      "task": "raw-find-one-by-code",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 346380.827,
+        "p50": 319343,
+        "p75": 365346,
+        "p99": 909667.16,
+        "mad": 37826,
+        "rme": 1.792
+      },
+      "throughputOps": {
+        "mean": 3101.079,
+        "p50": 3131.429
+      },
+      "samples": 2887,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.postgres@v1/insert",
+      "package": "@axisparkjs/data",
+      "suite": "data.postgres",
+      "task": "insert",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 2639555.977,
+        "p50": 1055874.5,
+        "p75": 1332782.5,
+        "p99": 45979180.43,
+        "mad": 189987,
+        "rme": 37.826
+      },
+      "throughputOps": {
+        "mean": 907.714,
+        "p50": 947.082
+      },
+      "samples": 390,
+      "baselineRatio": 1.0598,
+      "baseline": "raw-insert",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.postgres@v1/find-one-by-code",
+      "package": "@axisparkjs/data",
+      "suite": "data.postgres",
+      "task": "find-one-by-code",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 415436.379,
+        "p50": 395557.5,
+        "p75": 440490.75,
+        "p99": 719647.86,
+        "mad": 43334,
+        "rme": 1.583
+      },
+      "throughputOps": {
+        "mean": 2519.976,
+        "p50": 2528.078
+      },
+      "samples": 2408,
+      "baselineRatio": 1.1441,
+      "baseline": "raw-find-one-by-code",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.postgres@v1/raw-insert",
+      "package": "@axisparkjs/data",
+      "suite": "data.postgres",
+      "task": "raw-insert",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 1928351.484,
+        "p50": 923837,
+        "p75": 1192070.75,
+        "p99": 26100808.46,
+        "mad": 175629.5,
+        "rme": 20.697
+      },
+      "throughputOps": {
+        "mean": 1056.659,
+        "p50": 1082.442
+      },
+      "samples": 519,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/data/data.postgres@v1/raw-find-one-by-code",
+      "package": "@axisparkjs/data",
+      "suite": "data.postgres",
+      "task": "raw-find-one-by-code",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 368747.379,
+        "p50": 345747,
+        "p75": 396417,
+        "p99": 694270.87,
+        "mad": 42363,
+        "rme": 1.727
+      },
+      "throughputOps": {
+        "mean": 2859.908,
+        "p50": 2892.288
+      },
+      "samples": 2712,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/ddd/ddd.domain@v1/value-object",
+      "package": "@axisparkjs/ddd",
+      "suite": "ddd.domain",
+      "task": "value-object",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 51.26,
+        "p50": 40,
+        "p75": 50,
+        "p99": 130,
+        "mad": 1,
+        "rme": 6.828
+      },
+      "throughputOps": {
+        "mean": 24965822.239,
+        "p50": 25000000
+      },
+      "samples": 19508346,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/ddd/ddd.domain@v1/value-equals",
+      "package": "@axisparkjs/ddd",
+      "suite": "ddd.domain",
+      "task": "value-equals",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 202.661,
+        "p50": 160,
+        "p75": 241,
+        "p99": 381,
+        "mad": 11,
+        "rme": 0.3
+      },
+      "throughputOps": {
+        "mean": 5609713.665,
+        "p50": 6250000
+      },
+      "samples": 4934348,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/ddd/ddd.domain@v1/aggregate-with-event",
+      "package": "@axisparkjs/ddd",
+      "suite": "ddd.domain",
+      "task": "aggregate-with-event",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 207.298,
+        "p50": 180,
+        "p75": 200,
+        "p99": 400,
+        "mad": 10,
+        "rme": 0.43
+      },
+      "throughputOps": {
+        "mean": 5231274.59,
+        "p50": 5555555.556
+      },
+      "samples": 4823966,
+      "baselineRatio": 1.6364,
+      "baseline": "raw-object",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/ddd/ddd.domain@v1/raw-object",
+      "package": "@axisparkjs/ddd",
+      "suite": "ddd.domain",
+      "task": "raw-object",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 114.025,
+        "p50": 110,
+        "p75": 111,
+        "p99": 190,
+        "mad": 1,
+        "rme": 0.097
+      },
+      "throughputOps": {
+        "mean": 9038375.626,
+        "p50": 9090909.091
+      },
+      "samples": 8770026,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/di/di.register@v1/providers-1000",
+      "package": "@axisparkjs/di",
+      "suite": "di.register",
+      "task": "providers-1000",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 142031.907,
+        "p50": 132356,
+        "p75": 140177,
+        "p99": 260026.4,
+        "mad": 3165,
+        "rme": 0.467
+      },
+      "throughputOps": {
+        "mean": 7210.284,
+        "p50": 7555.381
+      },
+      "samples": 7041,
+      "baselineRatio": 4.0305,
+      "baseline": "raw-map",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/di/di.register@v1/raw-map",
+      "package": "@axisparkjs/di",
+      "suite": "di.register",
+      "task": "raw-map",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 36233.045,
+        "p50": 33099,
+        "p75": 33569,
+        "p99": 124884.7,
+        "mad": 470,
+        "rme": 0.577
+      },
+      "throughputOps": {
+        "mean": 29117.159,
+        "p50": 30212.393
+      },
+      "samples": 27600,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/di/di.resolve@v1/singleton",
+      "package": "@axisparkjs/di",
+      "suite": "di.resolve",
+      "task": "singleton",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 225.285,
+        "p50": 181,
+        "p75": 220,
+        "p99": 611,
+        "mad": 11,
+        "rme": 3.038
+      },
+      "throughputOps": {
+        "mean": 5118616.232,
+        "p50": 5524861.878
+      },
+      "samples": 4441049,
+      "baselineRatio": 6.0333,
+      "baseline": "raw-new",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/di/di.resolve@v1/transient-depth-5",
+      "package": "@axisparkjs/di",
+      "suite": "di.resolve",
+      "task": "transient-depth-5",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 3809.303,
+        "p50": 3665,
+        "p75": 4257,
+        "p99": 6951,
+        "mad": 591,
+        "rme": 0.496
+      },
+      "throughputOps": {
+        "mean": 285811.281,
+        "p50": 272851.296
+      },
+      "samples": 262516,
+      "baselineRatio": 122.1667,
+      "baseline": "raw-new",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/di/di.resolve@v1/scoped",
+      "package": "@axisparkjs/di",
+      "suite": "di.resolve",
+      "task": "scoped",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 1998.693,
+        "p50": 1733,
+        "p75": 2283,
+        "p99": 4226,
+        "mad": 310,
+        "rme": 0.545
+      },
+      "throughputOps": {
+        "mean": 557114.024,
+        "p50": 577034.045
+      },
+      "samples": 500327,
+      "baselineRatio": 57.7667,
+      "baseline": "raw-new",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/di/di.resolve@v1/raw-new",
+      "package": "@axisparkjs/di",
+      "suite": "di.resolve",
+      "task": "raw-new",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 34.022,
+        "p50": 30,
+        "p75": 30,
+        "p99": 61,
+        "mad": 0,
+        "rme": 0.746
+      },
+      "throughputOps": {
+        "mean": 32326594.711,
+        "p50": 33333333.333
+      },
+      "samples": 29392814,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/engine/engine.pipeline@v1/bare",
+      "package": "@axisparkjs/engine",
+      "suite": "engine.pipeline",
+      "task": "bare",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 1396.755,
+        "p50": 1272,
+        "p75": 1372,
+        "p99": 2764,
+        "mad": 70,
+        "rme": 0.501
+      },
+      "throughputOps": {
+        "mean": 760230.708,
+        "p50": 786163.522
+      },
+      "samples": 715946,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/engine/engine.pipeline@v1/guarded",
+      "package": "@axisparkjs/engine",
+      "suite": "engine.pipeline",
+      "task": "guarded",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 2011.059,
+        "p50": 1823,
+        "p75": 1923,
+        "p99": 5548,
+        "mad": 89,
+        "rme": 0.83
+      },
+      "throughputOps": {
+        "mean": 532914.215,
+        "p50": 548546.352
+      },
+      "samples": 497251,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/engine/engine.pipeline@v1/validated",
+      "package": "@axisparkjs/engine",
+      "suite": "engine.pipeline",
+      "task": "validated",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 7987.249,
+        "p50": 8362,
+        "p75": 9184,
+        "p99": 17326.1,
+        "mad": 1203,
+        "rme": 0.747
+      },
+      "throughputOps": {
+        "mean": 138540.498,
+        "p50": 119588.615
+      },
+      "samples": 125200,
+      "baselineRatio": 2.1031,
+      "baseline": "raw-validate",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/engine/engine.pipeline@v1/full",
+      "package": "@axisparkjs/engine",
+      "suite": "engine.pipeline",
+      "task": "full",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 8082.929,
+        "p50": 6710,
+        "p75": 9755,
+        "p99": 16363.3,
+        "mad": 351,
+        "rme": 0.449
+      },
+      "throughputOps": {
+        "mean": 134032.869,
+        "p50": 149031.297
+      },
+      "samples": 123718,
+      "baselineRatio": 1.6919,
+      "baseline": "raw-validate",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/engine/engine.pipeline@v1/raw-validate",
+      "package": "@axisparkjs/engine",
+      "suite": "engine.pipeline",
+      "task": "raw-validate",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 4217.977,
+        "p50": 3966,
+        "p75": 4116,
+        "p99": 7481,
+        "mad": 120,
+        "rme": 0.347
+      },
+      "throughputOps": {
+        "mean": 245572.969,
+        "p50": 252143.217
+      },
+      "samples": 237081,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.execute@v1/root",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.execute",
+      "task": "root",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 9090.744,
+        "p50": 7341,
+        "p75": 8783,
+        "p99": 24213.3,
+        "mad": 1532,
+        "rme": 5.01
+      },
+      "throughputOps": {
+        "mean": 138942.312,
+        "p50": 136221.223
+      },
+      "samples": 110002,
+      "baselineRatio": 2.7085,
+      "baseline": "raw-root",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.execute@v1/nested",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.execute",
+      "task": "nested",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 400439.47,
+        "p50": 386803,
+        "p75": 434744.75,
+        "p99": 880669.85,
+        "mad": 57751,
+        "rme": 1.305
+      },
+      "throughputOps": {
+        "mean": 2636.64,
+        "p50": 2585.296
+      },
+      "samples": 2498,
+      "baselineRatio": 2.5894,
+      "baseline": "raw-nested",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.execute@v1/raw-root",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.execute",
+      "task": "raw-root",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 3942.239,
+        "p50": 2714,
+        "p75": 3355,
+        "p99": 9985,
+        "mad": 521,
+        "rme": 9.007
+      },
+      "throughputOps": {
+        "mean": 366854.226,
+        "p50": 368459.838
+      },
+      "samples": 253663,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.execute@v1/raw-nested",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.execute",
+      "task": "raw-nested",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 161084.304,
+        "p50": 145445,
+        "p75": 165585,
+        "p99": 311210.12,
+        "mad": 20069,
+        "rme": 1.49
+      },
+      "throughputOps": {
+        "mean": 6721.044,
+        "p50": 6875.451
+      },
+      "samples": 6209,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.requests@v1/query-root",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.requests",
+      "task": "query-root",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 410217.486,
+        "p50": 376083,
+        "p75": 459791,
+        "p99": 1188319.21,
+        "mad": 81650,
+        "rme": 2.284
+      },
+      "throughputOps": {
+        "mean": 2779.524,
+        "p50": 2658.996
+      },
+      "samples": 2438,
+      "baselineRatio": 1.7085,
+      "baseline": "raw-query-root",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.requests@v1/query-nested",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.requests",
+      "task": "query-nested",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 696463.056,
+        "p50": 640757,
+        "p75": 679374,
+        "p99": 1235719.09,
+        "mad": 20551,
+        "rme": 1.165
+      },
+      "throughputOps": {
+        "mean": 1481.746,
+        "p50": 1560.654
+      },
+      "samples": 1437,
+      "baselineRatio": 1.5288,
+      "baseline": "raw-query-nested",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.requests@v1/subscription",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.requests",
+      "task": "subscription",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 248082.873,
+        "p50": 215208,
+        "p75": 300310,
+        "p99": 431711,
+        "mad": 29533,
+        "rme": 0.948
+      },
+      "throughputOps": {
+        "mean": 4309.901,
+        "p50": 4646.667
+      },
+      "samples": 4031,
+      "baselineRatio": 1.3195,
+      "baseline": "raw-subscription",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.requests@v1/raw-query-root",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.requests",
+      "task": "raw-query-root",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 242166.132,
+        "p50": 225809.5,
+        "p75": 240335.75,
+        "p99": 454187.64,
+        "mad": 8382.5,
+        "rme": 1.009
+      },
+      "throughputOps": {
+        "mean": 4249.688,
+        "p50": 4428.512
+      },
+      "samples": 4130,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.requests@v1/raw-query-nested",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.requests",
+      "task": "raw-query-nested",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 488560.234,
+        "p50": 431098,
+        "p75": 548557,
+        "p99": 956229.04,
+        "mad": 30064,
+        "rme": 1.131
+      },
+      "throughputOps": {
+        "mean": 2144.259,
+        "p50": 2319.658
+      },
+      "samples": 2047,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/graphql/graphql.requests@v1/raw-subscription",
+      "package": "@axisparkjs/graphql",
+      "suite": "graphql.requests",
+      "task": "raw-subscription",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 203867.177,
+        "p50": 190862.5,
+        "p75": 224324.5,
+        "p99": 439154.35,
+        "mad": 32393,
+        "rme": 0.916
+      },
+      "throughputOps": {
+        "mean": 5224.315,
+        "p50": 5239.374
+      },
+      "samples": 4906,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/grpc/grpc.calls@v1/unary",
+      "package": "@axisparkjs/grpc",
+      "suite": "grpc.calls",
+      "task": "unary",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 314155.079,
+        "p50": 281422,
+        "p75": 312348,
+        "p99": 555151.7,
+        "mad": 26824.5,
+        "rme": 5.019
+      },
+      "throughputOps": {
+        "mean": 3476.556,
+        "p50": 3553.382
+      },
+      "samples": 3184,
+      "baselineRatio": 0.9501,
+      "baseline": "raw-unary",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/grpc/grpc.calls@v1/server-stream",
+      "package": "@axisparkjs/grpc",
+      "suite": "grpc.calls",
+      "task": "server-stream",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 492804.594,
+        "p50": 434524,
+        "p75": 488508.75,
+        "p99": 850132.96,
+        "mad": 40820.5,
+        "rme": 5.398
+      },
+      "throughputOps": {
+        "mean": 2236.429,
+        "p50": 2301.369
+      },
+      "samples": 2030,
+      "baselineRatio": 0.8354,
+      "baseline": "raw-server-stream",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/grpc/grpc.calls@v1/client-stream",
+      "package": "@axisparkjs/grpc",
+      "suite": "grpc.calls",
+      "task": "client-stream",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 667404.664,
+        "p50": 549825,
+        "p75": 656357.5,
+        "p99": 1933051.27,
+        "mad": 74810,
+        "rme": 4.68
+      },
+      "throughputOps": {
+        "mean": 1743.159,
+        "p50": 1818.761
+      },
+      "samples": 1499,
+      "baselineRatio": 1.2966,
+      "baseline": "raw-client-stream",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/grpc/grpc.calls@v1/raw-unary",
+      "package": "@axisparkjs/grpc",
+      "suite": "grpc.calls",
+      "task": "raw-unary",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 393776.149,
+        "p50": 341916,
+        "p75": 406803,
+        "p99": 861323.2,
+        "mad": 58967,
+        "rme": 7.783
+      },
+      "throughputOps": {
+        "mean": 3000.699,
+        "p50": 2924.695
+      },
+      "samples": 2541,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/grpc/grpc.calls@v1/raw-server-stream",
+      "package": "@axisparkjs/grpc",
+      "suite": "grpc.calls",
+      "task": "raw-server-stream",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 493454.584,
+        "p50": 500261,
+        "p75": 538387,
+        "p99": 871492.5,
+        "mad": 57414,
+        "rme": 6.107
+      },
+      "throughputOps": {
+        "mean": 2230.947,
+        "p50": 1998.957
+      },
+      "samples": 2027,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/grpc/grpc.calls@v1/raw-client-stream",
+      "package": "@axisparkjs/grpc",
+      "suite": "grpc.calls",
+      "task": "raw-client-stream",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 465403.919,
+        "p50": 424048,
+        "p75": 483526,
+        "p99": 779587.31,
+        "mad": 43654.5,
+        "rme": 3.698
+      },
+      "throughputOps": {
+        "mean": 2318.713,
+        "p50": 2358.224
+      },
+      "samples": 2149,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http/http.dispatch@v1/get-10-routes",
+      "package": "@axisparkjs/http",
+      "suite": "http.dispatch",
+      "task": "get-10-routes",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 5712.544,
+        "p50": 4967,
+        "p75": 5618,
+        "p99": 17065,
+        "mad": 581,
+        "rme": 0.878
+      },
+      "throughputOps": {
+        "mean": 197634.429,
+        "p50": 201328.77
+      },
+      "samples": 175054,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http/http.dispatch@v1/get-500-routes",
+      "package": "@axisparkjs/http",
+      "suite": "http.dispatch",
+      "task": "get-500-routes",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 5934.23,
+        "p50": 5017,
+        "p75": 5749,
+        "p99": 17997,
+        "mad": 620,
+        "rme": 0.916
+      },
+      "throughputOps": {
+        "mean": 192085.063,
+        "p50": 199322.304
+      },
+      "samples": 168514,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http/http.dispatch@v1/version-header",
+      "package": "@axisparkjs/http",
+      "suite": "http.dispatch",
+      "task": "version-header",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 5972.264,
+        "p50": 5248,
+        "p75": 6009,
+        "p99": 18227,
+        "mad": 761,
+        "rme": 0.753
+      },
+      "throughputOps": {
+        "mean": 187691.214,
+        "p50": 190548.78
+      },
+      "samples": 167441,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http/http.dispatch@v1/version-uri",
+      "package": "@axisparkjs/http",
+      "suite": "http.dispatch",
+      "task": "version-uri",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 6337.234,
+        "p50": 5538,
+        "p75": 6460,
+        "p99": 19269,
+        "mad": 831,
+        "rme": 0.794
+      },
+      "throughputOps": {
+        "mean": 177325.071,
+        "p50": 180570.603
+      },
+      "samples": 157798,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http/http.routes@v1/table-10",
+      "package": "@axisparkjs/http",
+      "suite": "http.routes",
+      "task": "table-10",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 307251.194,
+        "p50": 224292,
+        "p75": 324742,
+        "p99": 1035438.48,
+        "mad": 24165,
+        "rme": 4.331
+      },
+      "throughputOps": {
+        "mean": 3952.739,
+        "p50": 4458.474
+      },
+      "samples": 3255,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http/http.routes@v1/table-500",
+      "package": "@axisparkjs/http",
+      "suite": "http.routes",
+      "task": "table-500",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 226123445.438,
+        "p50": 210087303.5,
+        "p75": 235968566.75,
+        "p99": 320867831.51,
+        "mad": 5255434,
+        "rme": 3.721
+      },
+      "throughputOps": {
+        "mean": 4.5,
+        "p50": 4.76
+      },
+      "samples": 64,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-express/http-express.requests@v1/get",
+      "package": "@axisparkjs/http-express",
+      "suite": "http-express.requests",
+      "task": "get",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 190862.676,
+        "p50": 174518,
+        "p75": 204868.25,
+        "p99": 397431.68,
+        "mad": 24256,
+        "rme": 1.24
+      },
+      "throughputOps": {
+        "mean": 5737.361,
+        "p50": 5730.068
+      },
+      "samples": 5240,
+      "baselineRatio": 1.3638,
+      "baseline": "raw-get",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-express/http-express.requests@v1/post",
+      "package": "@axisparkjs/http-express",
+      "suite": "http-express.requests",
+      "task": "post",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 230773.177,
+        "p50": 213856,
+        "p75": 245711.25,
+        "p99": 536265.07,
+        "mad": 28041,
+        "rme": 1.108
+      },
+      "throughputOps": {
+        "mean": 4592.717,
+        "p50": 4676.044
+      },
+      "samples": 4334,
+      "baselineRatio": 1.0989,
+      "baseline": "raw-post",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-express/http-express.requests@v1/upload",
+      "package": "@axisparkjs/http-express",
+      "suite": "http-express.requests",
+      "task": "upload",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 270046.579,
+        "p50": 244437,
+        "p75": 287155,
+        "p99": 532905.51,
+        "mad": 38091,
+        "rme": 2.717
+      },
+      "throughputOps": {
+        "mean": 4061.511,
+        "p50": 4091.034
+      },
+      "samples": 3704,
+      "baselineRatio": 1.0494,
+      "baseline": "raw-upload",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-express/http-express.requests@v1/raw-get",
+      "package": "@axisparkjs/http-express",
+      "suite": "http-express.requests",
+      "task": "raw-get",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 128862.441,
+        "p50": 117444,
+        "p75": 134970,
+        "p99": 262881.6,
+        "mad": 14622,
+        "rme": 1.704
+      },
+      "throughputOps": {
+        "mean": 8311.193,
+        "p50": 8514.696
+      },
+      "samples": 7761,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-express/http-express.requests@v1/raw-post",
+      "package": "@axisparkjs/http-express",
+      "suite": "http-express.requests",
+      "task": "raw-post",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 210491.289,
+        "p50": 189806,
+        "p75": 231387.25,
+        "p99": 431919.5,
+        "mad": 34315.5,
+        "rme": 1.521
+      },
+      "throughputOps": {
+        "mean": 5199.604,
+        "p50": 5268.537
+      },
+      "samples": 4751,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-express/http-express.requests@v1/raw-upload",
+      "package": "@axisparkjs/http-express",
+      "suite": "http-express.requests",
+      "task": "raw-upload",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 237279.709,
+        "p50": 214157,
+        "p75": 254326.5,
+        "p99": 442972.46,
+        "mad": 35583,
+        "rme": 3.407
+      },
+      "throughputOps": {
+        "mean": 4695.681,
+        "p50": 4669.471
+      },
+      "samples": 4215,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-fastify/http-fastify.requests@v1/get",
+      "package": "@axisparkjs/http-fastify",
+      "suite": "http-fastify.requests",
+      "task": "get",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 130782.679,
+        "p50": 115521,
+        "p75": 133253,
+        "p99": 293998.38,
+        "mad": 12428,
+        "rme": 1.709
+      },
+      "throughputOps": {
+        "mean": 8328.863,
+        "p50": 8656.435
+      },
+      "samples": 7647,
+      "baselineRatio": 1.5739,
+      "baseline": "raw-get",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-fastify/http-fastify.requests@v1/post",
+      "package": "@axisparkjs/http-fastify",
+      "suite": "http-fastify.requests",
+      "task": "post",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 184521.457,
+        "p50": 167684,
+        "p75": 201797.5,
+        "p99": 371098.83,
+        "mad": 26339.5,
+        "rme": 1.442
+      },
+      "throughputOps": {
+        "mean": 5832.81,
+        "p50": 5963.598
+      },
+      "samples": 5420,
+      "baselineRatio": 1.1196,
+      "baseline": "raw-post",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-fastify/http-fastify.requests@v1/upload",
+      "package": "@axisparkjs/http-fastify",
+      "suite": "http-fastify.requests",
+      "task": "upload",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 268032.303,
+        "p50": 260766,
+        "p75": 294501,
+        "p99": 499733.2,
+        "mad": 40350,
+        "rme": 2.865
+      },
+      "throughputOps": {
+        "mean": 3991.974,
+        "p50": 3834.856
+      },
+      "samples": 3731,
+      "baselineRatio": 1.3791,
+      "baseline": "raw-upload",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-fastify/http-fastify.requests@v1/raw-get",
+      "package": "@axisparkjs/http-fastify",
+      "suite": "http-fastify.requests",
+      "task": "raw-get",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 95050.723,
+        "p50": 78236,
+        "p75": 107859,
+        "p99": 214996,
+        "mad": 10205,
+        "rme": 1.658
+      },
+      "throughputOps": {
+        "mean": 11743.667,
+        "p50": 12781.84
+      },
+      "samples": 10521,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-fastify/http-fastify.requests@v1/raw-post",
+      "package": "@axisparkjs/http-fastify",
+      "suite": "http-fastify.requests",
+      "task": "raw-post",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 163372.292,
+        "p50": 149771,
+        "p75": 188148,
+        "p99": 352277.8,
+        "mad": 31456.5,
+        "rme": 1.659
+      },
+      "throughputOps": {
+        "mean": 6918.117,
+        "p50": 6676.86
+      },
+      "samples": 6121,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/http-fastify/http-fastify.requests@v1/raw-upload",
+      "package": "@axisparkjs/http-fastify",
+      "suite": "http-fastify.requests",
+      "task": "raw-upload",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 210370.654,
+        "p50": 191763.5,
+        "p75": 216888.5,
+        "p99": 379743.21,
+        "mad": 22677.5,
+        "rme": 3.677
+      },
+      "throughputOps": {
+        "mean": 5144.697,
+        "p50": 5214.757
+      },
+      "samples": 4754,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/kafka/kafka.messages@v1/produce",
+      "package": "@axisparkjs/kafka",
+      "suite": "kafka.messages",
+      "task": "produce",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 445865.017,
+        "p50": 387415.5,
+        "p75": 475232.75,
+        "p99": 1440182.79,
+        "mad": 63619.5,
+        "rme": 2.124
+      },
+      "throughputOps": {
+        "mean": 2506.108,
+        "p50": 2581.208
+      },
+      "samples": 2244,
+      "baselineRatio": 1.0198,
+      "baseline": "raw-produce",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/kafka/kafka.messages@v1/produce-consume",
+      "package": "@axisparkjs/kafka",
+      "suite": "kafka.messages",
+      "task": "produce-consume",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 1026336.775,
+        "p50": 878777,
+        "p75": 1046850,
+        "p99": 2557483.3,
+        "mad": 98681,
+        "rme": 4.717
+      },
+      "throughputOps": {
+        "mean": 1071.638,
+        "p50": 1137.945
+      },
+      "samples": 975,
+      "baselineRatio": 1.014,
+      "baseline": "raw-produce-consume",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/kafka/kafka.messages@v1/raw-produce",
+      "package": "@axisparkjs/kafka",
+      "suite": "kafka.messages",
+      "task": "raw-produce",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 526406.102,
+        "p50": 379882.5,
+        "p75": 498300.5,
+        "p99": 2145631.9,
+        "mad": 70143.5,
+        "rme": 3.716
+      },
+      "throughputOps": {
+        "mean": 2489.915,
+        "p50": 2632.393
+      },
+      "samples": 1900,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/kafka/kafka.messages@v1/raw-produce-consume",
+      "package": "@axisparkjs/kafka",
+      "suite": "kafka.messages",
+      "task": "raw-produce-consume",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 1086071.173,
+        "p50": 916347,
+        "p75": 1189367,
+        "p99": 3020995.8,
+        "mad": 165991,
+        "rme": 3.048
+      },
+      "throughputOps": {
+        "mean": 1048.498,
+        "p50": 1091.29
+      },
+      "samples": 921,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/logger/logger.write@v1/filtered",
+      "package": "@axisparkjs/logger",
+      "suite": "logger.write",
+      "task": "filtered",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 293.879,
+        "p50": 191,
+        "p75": 270,
+        "p99": 1171,
+        "mad": 20,
+        "rme": 1.725
+      },
+      "throughputOps": {
+        "mean": 4574899.414,
+        "p50": 5235602.094
+      },
+      "samples": 3403665,
+      "baselineRatio": 0.8682,
+      "baseline": "raw-console",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/logger/logger.write@v1/simple",
+      "package": "@axisparkjs/logger",
+      "suite": "logger.write",
+      "task": "simple",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 2167.246,
+        "p50": 1893,
+        "p75": 2163,
+        "p99": 6229,
+        "mad": 190,
+        "rme": 0.313
+      },
+      "throughputOps": {
+        "mean": 504867.951,
+        "p50": 528262.018
+      },
+      "samples": 461415,
+      "baselineRatio": 8.6045,
+      "baseline": "raw-console",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/logger/logger.write@v1/simple-metadata",
+      "package": "@axisparkjs/logger",
+      "suite": "logger.write",
+      "task": "simple-metadata",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 2688.321,
+        "p50": 2283,
+        "p75": 2614,
+        "p99": 7631,
+        "mad": 230,
+        "rme": 0.586
+      },
+      "throughputOps": {
+        "mean": 415734.887,
+        "p50": 438020.149
+      },
+      "samples": 371980,
+      "baselineRatio": 10.3773,
+      "baseline": "raw-console",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/logger/logger.write@v1/json",
+      "package": "@axisparkjs/logger",
+      "suite": "logger.write",
+      "task": "json",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 2898.212,
+        "p50": 2473,
+        "p75": 3175,
+        "p99": 7311,
+        "mad": 319,
+        "rme": 0.539
+      },
+      "throughputOps": {
+        "mean": 382713.283,
+        "p50": 404367.165
+      },
+      "samples": 345041,
+      "baselineRatio": 11.19,
+      "baseline": "raw-console",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/logger/logger.write@v1/child",
+      "package": "@axisparkjs/logger",
+      "suite": "logger.write",
+      "task": "child",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 2733.125,
+        "p50": 2273,
+        "p75": 2614,
+        "p99": 7972,
+        "mad": 210,
+        "rme": 0.485
+      },
+      "throughputOps": {
+        "mean": 411626.483,
+        "p50": 439947.206
+      },
+      "samples": 365882,
+      "baselineRatio": 10.3318,
+      "baseline": "raw-console",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/logger/logger.write@v1/transports-3",
+      "package": "@axisparkjs/logger",
+      "suite": "logger.write",
+      "task": "transports-3",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 4494.141,
+        "p50": 4046,
+        "p75": 4366,
+        "p99": 12489,
+        "mad": 241,
+        "rme": 0.489
+      },
+      "throughputOps": {
+        "mean": 238285.651,
+        "p50": 247157.687
+      },
+      "samples": 222512,
+      "baselineRatio": 18.3909,
+      "baseline": "raw-console",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/logger/logger.write@v1/raw-console",
+      "package": "@axisparkjs/logger",
+      "suite": "logger.write",
+      "task": "raw-console",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 276.183,
+        "p50": 220,
+        "p75": 241,
+        "p99": 1162,
+        "mad": 20,
+        "rme": 0.757
+      },
+      "throughputOps": {
+        "mean": 4226352.162,
+        "p50": 4545454.545
+      },
+      "samples": 3620793,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/mcp/mcp.tools@v1/list-tools",
+      "package": "@axisparkjs/mcp",
+      "suite": "mcp.tools",
+      "task": "list-tools",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 21988.792,
+        "p50": 17456,
+        "p75": 18077,
+        "p99": 44798.53,
+        "mad": 481,
+        "rme": 5.393
+      },
+      "throughputOps": {
+        "mean": 55226.135,
+        "p50": 57286.893
+      },
+      "samples": 45478,
+      "baselineRatio": 1.0196,
+      "baseline": "raw-list-tools",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/mcp/mcp.tools@v1/call-search",
+      "package": "@axisparkjs/mcp",
+      "suite": "mcp.tools",
+      "task": "call-search",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 27941.701,
+        "p50": 21151,
+        "p75": 22764,
+        "p99": 60822.33,
+        "mad": 781,
+        "rme": 5.024
+      },
+      "throughputOps": {
+        "mean": 43978.541,
+        "p50": 47279.088
+      },
+      "samples": 35789,
+      "baselineRatio": 0.8148,
+      "baseline": "raw-call-search",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/mcp/mcp.tools@v1/call-no-args",
+      "package": "@axisparkjs/mcp",
+      "suite": "mcp.tools",
+      "task": "call-no-args",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 20857.242,
+        "p50": 16625,
+        "p75": 17176,
+        "p99": 42849.6,
+        "mad": 440,
+        "rme": 5.683
+      },
+      "throughputOps": {
+        "mean": 57996.423,
+        "p50": 60150.376
+      },
+      "samples": 47945,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/mcp/mcp.tools@v1/raw-list-tools",
+      "package": "@axisparkjs/mcp",
+      "suite": "mcp.tools",
+      "task": "raw-list-tools",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 22298.247,
+        "p50": 17116,
+        "p75": 17776,
+        "p99": 49397.4,
+        "mad": 450,
+        "rme": 5.598
+      },
+      "throughputOps": {
+        "mean": 55851.422,
+        "p50": 58424.866
+      },
+      "samples": 44847,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/mcp/mcp.tools@v1/raw-call-search",
+      "package": "@axisparkjs/mcp",
+      "suite": "mcp.tools",
+      "task": "raw-call-search",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 30921.774,
+        "p50": 25908.5,
+        "p75": 31987,
+        "p99": 56814,
+        "mad": 8302.5,
+        "rme": 6.649
+      },
+      "throughputOps": {
+        "mean": 43170.833,
+        "p50": 38597.372
+      },
+      "samples": 32340,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/openapi/openapi.document@v1/generate-10",
+      "package": "@axisparkjs/openapi",
+      "suite": "openapi.document",
+      "task": "generate-10",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 108452.948,
+        "p50": 83558.5,
+        "p75": 96525.5,
+        "p99": 194135.15,
+        "mad": 10330.5,
+        "rme": 7.021
+      },
+      "throughputOps": {
+        "mean": 11606.124,
+        "p50": 11967.663
+      },
+      "samples": 9272,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/openapi/openapi.document@v1/generate-500",
+      "package": "@axisparkjs/openapi",
+      "suite": "openapi.document",
+      "task": "generate-500",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 6995056.266,
+        "p50": 6097942,
+        "p75": 6661062,
+        "p99": 15595918,
+        "mad": 461564,
+        "rme": 5.802
+      },
+      "throughputOps": {
+        "mean": 153.948,
+        "p50": 163.99
+      },
+      "samples": 143,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/openapi/openapi.document@v1/json-500",
+      "package": "@axisparkjs/openapi",
+      "suite": "openapi.document",
+      "task": "json-500",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 12569747.063,
+        "p50": 12097108,
+        "p75": 14002319.5,
+        "p99": 22661997.16,
+        "mad": 2276541.5,
+        "rme": 6.388
+      },
+      "throughputOps": {
+        "mean": 84.965,
+        "p50": 82.665
+      },
+      "samples": 80,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/openapi/openapi.document@v1/yaml-500",
+      "package": "@axisparkjs/openapi",
+      "suite": "openapi.document",
+      "task": "yaml-500",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 49215462.234,
+        "p50": 43936878.5,
+        "p75": 55039084.5,
+        "p99": 87981671.12,
+        "mad": 4483473.5,
+        "rme": 6.773
+      },
+      "throughputOps": {
+        "mean": 21.58,
+        "p50": 22.76
+      },
+      "samples": 64,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/rabbitmq/rabbitmq.messages@v1/publish-consume",
+      "package": "@axisparkjs/rabbitmq",
+      "suite": "rabbitmq.messages",
+      "task": "publish-consume",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 303770.753,
+        "p50": 279066.5,
+        "p75": 334611,
+        "p99": 825898.34,
+        "mad": 47956,
+        "rme": 1.706
+      },
+      "throughputOps": {
+        "mean": 3605.963,
+        "p50": 3583.375
+      },
+      "samples": 3292,
+      "baselineRatio": 1.2683,
+      "baseline": "raw-publish-consume",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/rabbitmq/rabbitmq.messages@v1/raw-publish-consume",
+      "package": "@axisparkjs/rabbitmq",
+      "suite": "rabbitmq.messages",
+      "task": "raw-publish-consume",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 276345.393,
+        "p50": 254196,
+        "p75": 292558.5,
+        "p99": 694815,
+        "mad": 33700,
+        "rme": 1.465
+      },
+      "throughputOps": {
+        "mean": 3902.197,
+        "p50": 3933.972
+      },
+      "samples": 3619,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/redis/redis.commands@v1/connection-get",
+      "package": "@axisparkjs/redis",
+      "suite": "redis.commands",
+      "task": "connection-get",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 84496.104,
+        "p50": 80740,
+        "p75": 89758,
+        "p99": 234595.64,
+        "mad": 7301,
+        "rme": 0.938
+      },
+      "throughputOps": {
+        "mean": 12228.448,
+        "p50": 12385.435
+      },
+      "samples": 11835,
+      "baselineRatio": 0.9191,
+      "baseline": "raw-get",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/redis/redis.commands@v1/connection-set",
+      "package": "@axisparkjs/redis",
+      "suite": "redis.commands",
+      "task": "connection-set",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 81324.084,
+        "p50": 78787,
+        "p75": 84936,
+        "p99": 127973.36,
+        "mad": 6139,
+        "rme": 0.74
+      },
+      "throughputOps": {
+        "mean": 12647.984,
+        "p50": 12692.449
+      },
+      "samples": 12297,
+      "baselineRatio": 0.844,
+      "baseline": "raw-set",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/redis/redis.commands@v1/store-get",
+      "package": "@axisparkjs/redis",
+      "suite": "redis.commands",
+      "task": "store-get",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 88381.845,
+        "p50": 85267,
+        "p75": 93160.5,
+        "p99": 143975.52,
+        "mad": 8091.5,
+        "rme": 0.653
+      },
+      "throughputOps": {
+        "mean": 11724.172,
+        "p50": 11727.867
+      },
+      "samples": 11315,
+      "baselineRatio": 0.9651,
+      "baseline": "raw-get",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/redis/redis.commands@v1/store-set",
+      "package": "@axisparkjs/redis",
+      "suite": "redis.commands",
+      "task": "store-set",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 83691.044,
+        "p50": 80178.5,
+        "p75": 89743,
+        "p99": 121860.52,
+        "mad": 6995.5,
+        "rme": 0.468
+      },
+      "throughputOps": {
+        "mean": 12164.841,
+        "p50": 12472.171
+      },
+      "samples": 11949,
+      "baselineRatio": 0.8777,
+      "baseline": "raw-set",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/redis/redis.commands@v1/raw-get",
+      "package": "@axisparkjs/redis",
+      "suite": "redis.commands",
+      "task": "raw-get",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 96740.019,
+        "p50": 87850,
+        "p75": 100378,
+        "p99": 220359.6,
+        "mad": 9855,
+        "rme": 1.241
+      },
+      "throughputOps": {
+        "mean": 11097.563,
+        "p50": 11383.039
+      },
+      "samples": 10337,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/redis/redis.commands@v1/raw-set",
+      "package": "@axisparkjs/redis",
+      "suite": "redis.commands",
+      "task": "raw-set",
+      "tier": "infra",
+      "latencyNs": {
+        "mean": 100189.134,
+        "p50": 92206.5,
+        "p75": 105406,
+        "p99": 195842.67,
+        "mad": 11978.5,
+        "rme": 1.929
+      },
+      "throughputOps": {
+        "mean": 10741.383,
+        "p50": 10845.222
+      },
+      "samples": 9982,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/schedule/schedule.jobs@v1/register-start-100",
+      "package": "@axisparkjs/schedule",
+      "suite": "schedule.jobs",
+      "task": "register-start-100",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 209623.428,
+        "p50": 120438,
+        "p75": 189080,
+        "p99": 527409.5,
+        "mad": 26829,
+        "rme": 11.903
+      },
+      "throughputOps": {
+        "mean": 7603.992,
+        "p50": 8303.027
+      },
+      "samples": 4771,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/schedule/schedule.jobs@v1/tick",
+      "package": "@axisparkjs/schedule",
+      "suite": "schedule.jobs",
+      "task": "tick",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 73995.085,
+        "p50": 57385,
+        "p75": 85652,
+        "p99": 197578.04,
+        "mad": 6961,
+        "rme": 2.599
+      },
+      "throughputOps": {
+        "mean": 15544.968,
+        "p50": 17426.157
+      },
+      "samples": 13515,
+      "baselineRatio": 1.286,
+      "baseline": "raw-cron-tick",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/schedule/schedule.jobs@v1/raw-cron-tick",
+      "package": "@axisparkjs/schedule",
+      "suite": "schedule.jobs",
+      "task": "raw-cron-tick",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 51672.273,
+        "p50": 43945,
+        "p75": 48001,
+        "p99": 146920.4,
+        "mad": 2864,
+        "rme": 0.946
+      },
+      "throughputOps": {
+        "mean": 21213.155,
+        "p50": 22755.717
+      },
+      "samples": 19353,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/security/security.pipeline@v1/public",
+      "package": "@axisparkjs/security",
+      "suite": "security.pipeline",
+      "task": "public",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 11641.594,
+        "p50": 9765,
+        "p75": 11628,
+        "p99": 41321.02,
+        "mad": 1863,
+        "rme": 1.311
+      },
+      "throughputOps": {
+        "mean": 104765.903,
+        "p50": 102406.554
+      },
+      "samples": 85899,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/security/security.pipeline@v1/authenticated",
+      "package": "@axisparkjs/security",
+      "suite": "security.pipeline",
+      "task": "authenticated",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 10391.109,
+        "p50": 8973,
+        "p75": 10646,
+        "p99": 32210.16,
+        "mad": 1432,
+        "rme": 0.904
+      },
+      "throughputOps": {
+        "mean": 111743.635,
+        "p50": 111445.447
+      },
+      "samples": 96237,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/security/security.pipeline@v1/policies-2",
+      "package": "@axisparkjs/security",
+      "suite": "security.pipeline",
+      "task": "policies-2",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 11635.401,
+        "p50": 9584,
+        "p75": 12087,
+        "p99": 40880.99,
+        "mad": 2093,
+        "rme": 1.178
+      },
+      "throughputOps": {
+        "mean": 103177.164,
+        "p50": 104340.568
+      },
+      "samples": 85945,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/security/security.pipeline@v1/rejected",
+      "package": "@axisparkjs/security",
+      "suite": "security.pipeline",
+      "task": "rejected",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 17059.91,
+        "p50": 14642,
+        "p75": 16184,
+        "p99": 43895,
+        "mad": 1453,
+        "rme": 0.979
+      },
+      "throughputOps": {
+        "mean": 65537.859,
+        "p50": 68296.681
+      },
+      "samples": 58617,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/store/store.memory@v1/cache-get",
+      "package": "@axisparkjs/store",
+      "suite": "store.memory",
+      "task": "cache-get",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 513.966,
+        "p50": 361,
+        "p75": 500,
+        "p99": 1352,
+        "mad": 91,
+        "rme": 5.047
+      },
+      "throughputOps": {
+        "mean": 2759681.832,
+        "p50": 2770083.102
+      },
+      "samples": 1945655,
+      "baselineRatio": 2.7769,
+      "baseline": "raw-map-get",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/store/store.memory@v1/cache-set",
+      "package": "@axisparkjs/store",
+      "suite": "store.memory",
+      "task": "cache-set",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 675.198,
+        "p50": 431,
+        "p75": 591,
+        "p99": 2714,
+        "mad": 100,
+        "rme": 3.215
+      },
+      "throughputOps": {
+        "mean": 2241951.997,
+        "p50": 2320185.615
+      },
+      "samples": 1481145,
+      "baselineRatio": 3.9182,
+      "baseline": "raw-map-set",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/store/store.memory@v1/rate-limit-consume",
+      "package": "@axisparkjs/store",
+      "suite": "store.memory",
+      "task": "rate-limit-consume",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 267.212,
+        "p50": 220,
+        "p75": 280,
+        "p99": 650,
+        "mad": 20,
+        "rme": 0.596
+      },
+      "throughputOps": {
+        "mean": 4286835.685,
+        "p50": 4545454.545
+      },
+      "samples": 3742345,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/store/store.memory@v1/lock-acquire-release",
+      "package": "@axisparkjs/store",
+      "suite": "store.memory",
+      "task": "lock-acquire-release",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 1010.636,
+        "p50": 731,
+        "p75": 1012,
+        "p99": 3966,
+        "mad": 181,
+        "rme": 3.561
+      },
+      "throughputOps": {
+        "mean": 1332822.025,
+        "p50": 1367989.056
+      },
+      "samples": 989476,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/store/store.memory@v1/provider-shared",
+      "package": "@axisparkjs/store",
+      "suite": "store.memory",
+      "task": "provider-shared",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 530.989,
+        "p50": 391,
+        "p75": 541,
+        "p99": 1472,
+        "mad": 31,
+        "rme": 0.934
+      },
+      "throughputOps": {
+        "mean": 2256251.229,
+        "p50": 2557544.757
+      },
+      "samples": 1883278,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/store/store.memory@v1/raw-map-get",
+      "package": "@axisparkjs/store",
+      "suite": "store.memory",
+      "task": "raw-map-get",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 150.492,
+        "p50": 130,
+        "p75": 150,
+        "p99": 421,
+        "mad": 11,
+        "rme": 0.231
+      },
+      "throughputOps": {
+        "mean": 7364624.395,
+        "p50": 7692307.692
+      },
+      "samples": 6644894,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/store/store.memory@v1/raw-map-set",
+      "package": "@axisparkjs/store",
+      "suite": "store.memory",
+      "task": "raw-map-set",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 130.814,
+        "p50": 110,
+        "p75": 130,
+        "p99": 391,
+        "mad": 10,
+        "rme": 0.565
+      },
+      "throughputOps": {
+        "mean": 8676742.844,
+        "p50": 9090909.091
+      },
+      "samples": 7644458,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/test/test.factory@v1/create-10",
+      "package": "@axisparkjs/test",
+      "suite": "test.factory",
+      "task": "create-10",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 2112.571,
+        "p50": 1672,
+        "p75": 2223,
+        "p99": 6900,
+        "mad": 280,
+        "rme": 0.965
+      },
+      "throughputOps": {
+        "mean": 566857.72,
+        "p50": 598086.124
+      },
+      "samples": 473357,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/test/test.factory@v1/create-init-get-10",
+      "package": "@axisparkjs/test",
+      "suite": "test.factory",
+      "task": "create-init-get-10",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 256743.845,
+        "p50": 197122,
+        "p75": 243963.5,
+        "p99": 793746.5,
+        "mad": 33089,
+        "rme": 5.673
+      },
+      "throughputOps": {
+        "mean": 4934.438,
+        "p50": 5073
+      },
+      "samples": 3896,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/websocket/websocket.dispatch@v1/message",
+      "package": "@axisparkjs/websocket",
+      "suite": "websocket.dispatch",
+      "task": "message",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 3145.093,
+        "p50": 2644,
+        "p75": 3165,
+        "p99": 10796,
+        "mad": 421,
+        "rme": 0.694
+      },
+      "throughputOps": {
+        "mean": 368540.723,
+        "p50": 378214.826
+      },
+      "samples": 317957,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/websocket/websocket.dispatch@v1/explicit-ack",
+      "package": "@axisparkjs/websocket",
+      "suite": "websocket.dispatch",
+      "task": "explicit-ack",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 3074.869,
+        "p50": 2634,
+        "p75": 3155,
+        "p99": 10756,
+        "mad": 491,
+        "rme": 0.754
+      },
+      "throughputOps": {
+        "mean": 379387.046,
+        "p50": 379650.721
+      },
+      "samples": 325218,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/websocket/websocket.dispatch@v1/regex-event",
+      "package": "@axisparkjs/websocket",
+      "suite": "websocket.dispatch",
+      "task": "regex-event",
+      "tier": "micro",
+      "latencyNs": {
+        "mean": 3505.333,
+        "p50": 2965,
+        "p75": 3525,
+        "p99": 14241,
+        "mad": 611,
+        "rme": 0.734
+      },
+      "throughputOps": {
+        "mean": 340086.049,
+        "p50": 337268.128
+      },
+      "samples": 285283,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/websocket-socketio/websocket-socketio.roundtrip@v1/roundtrip",
+      "package": "@axisparkjs/websocket-socketio",
+      "suite": "websocket-socketio.roundtrip",
+      "task": "roundtrip",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 65583.767,
+        "p50": 55177,
+        "p75": 70354,
+        "p99": 197241.53,
+        "mad": 12408.5,
+        "rme": 2.209
+      },
+      "throughputOps": {
+        "mean": 18173.107,
+        "p50": 18123.494
+      },
+      "samples": 15248,
+      "baselineRatio": 1.5485,
+      "baseline": "raw-roundtrip",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/websocket-socketio/websocket-socketio.roundtrip@v1/raw-roundtrip",
+      "package": "@axisparkjs/websocket-socketio",
+      "suite": "websocket-socketio.roundtrip",
+      "task": "raw-roundtrip",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 36093.853,
+        "p50": 33550,
+        "p75": 34280,
+        "p99": 72726,
+        "mad": 811,
+        "rme": 0.49
+      },
+      "throughputOps": {
+        "mean": 28707.521,
+        "p50": 29806.259
+      },
+      "samples": 27706,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/websocket-ws/websocket-ws.roundtrip@v1/roundtrip",
+      "package": "@axisparkjs/websocket-ws",
+      "suite": "websocket-ws.roundtrip",
+      "task": "roundtrip",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 30743.127,
+        "p50": 27931,
+        "p75": 29684,
+        "p99": 62325.8,
+        "mad": 871,
+        "rme": 0.544
+      },
+      "throughputOps": {
+        "mean": 33996.557,
+        "p50": 35802.513
+      },
+      "samples": 32528,
+      "baselineRatio": 1.1571,
+      "baseline": "raw-roundtrip",
+      "heapBytes": null
+    },
+    {
+      "id": "@axisparkjs/websocket-ws/websocket-ws.roundtrip@v1/raw-roundtrip",
+      "package": "@axisparkjs/websocket-ws",
+      "suite": "websocket-ws.roundtrip",
+      "task": "raw-roundtrip",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 25374.087,
+        "p50": 24116,
+        "p75": 24507,
+        "p99": 43979,
+        "mad": 271,
+        "rme": 0.36
+      },
+      "throughputOps": {
+        "mean": 40278.372,
+        "p50": 41466.246
+      },
+      "samples": 39411,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/app.hello-world@v1/lifecycle",
+      "package": "scenarios",
+      "suite": "app.hello-world",
+      "task": "lifecycle",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 20284.799,
+        "p50": 11217,
+        "p75": 16364,
+        "p99": 45715.6,
+        "mad": 1343,
+        "rme": 11.663
+      },
+      "throughputOps": {
+        "mean": 80054.807,
+        "p50": 89150.397
+      },
+      "samples": 49298,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": 14040
+    },
+    {
+      "id": "scenarios/app.todo-crud@v1/express-list",
+      "package": "scenarios",
+      "suite": "app.todo-crud",
+      "task": "express-list",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 161816.6,
+        "p50": 148920.5,
+        "p75": 175026.75,
+        "p99": 330111.01,
+        "mad": 21551.5,
+        "rme": 0.984
+      },
+      "throughputOps": {
+        "mean": 6576.852,
+        "p50": 6714.992
+      },
+      "samples": 6180,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/app.todo-crud@v1/express-get",
+      "package": "scenarios",
+      "suite": "app.todo-crud",
+      "task": "express-get",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 153225.94,
+        "p50": 138646,
+        "p75": 169646.5,
+        "p99": 304732.2,
+        "mad": 20560,
+        "rme": 0.961
+      },
+      "throughputOps": {
+        "mean": 6964.203,
+        "p50": 7212.613
+      },
+      "samples": 6527,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/app.todo-crud@v1/express-update",
+      "package": "scenarios",
+      "suite": "app.todo-crud",
+      "task": "express-update",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 248322.229,
+        "p50": 233826,
+        "p75": 276359,
+        "p99": 454837.16,
+        "mad": 41161,
+        "rme": 2.101
+      },
+      "throughputOps": {
+        "mean": 4436.01,
+        "p50": 4276.684
+      },
+      "samples": 4033,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/app.todo-crud@v1/fastify-list",
+      "package": "scenarios",
+      "suite": "app.todo-crud",
+      "task": "fastify-list",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 144222.317,
+        "p50": 141469,
+        "p75": 165120,
+        "p99": 253115,
+        "mad": 23770.5,
+        "rme": 1.732
+      },
+      "throughputOps": {
+        "mean": 7700.23,
+        "p50": 7068.686
+      },
+      "samples": 6934,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/app.todo-crud@v1/fastify-get",
+      "package": "scenarios",
+      "suite": "app.todo-crud",
+      "task": "fastify-get",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 113949.645,
+        "p50": 103213,
+        "p75": 120067,
+        "p99": 230960.68,
+        "mad": 14101,
+        "rme": 1.876
+      },
+      "throughputOps": {
+        "mean": 9473.003,
+        "p50": 9688.702
+      },
+      "samples": 8777,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/app.todo-crud@v1/fastify-update",
+      "package": "scenarios",
+      "suite": "app.todo-crud",
+      "task": "fastify-update",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 132603.173,
+        "p50": 121465,
+        "p75": 140415.5,
+        "p99": 229049.89,
+        "mad": 13825,
+        "rme": 1.464
+      },
+      "throughputOps": {
+        "mean": 7955.036,
+        "p50": 8232.824
+      },
+      "samples": 7542,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/boot.empty@v1/create-init-destroy",
+      "package": "scenarios",
+      "suite": "boot.empty",
+      "task": "create-init-destroy",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 301875.081,
+        "p50": 218403,
+        "p75": 286179,
+        "p99": 1962948.9,
+        "mad": 49673,
+        "rme": 5.073
+      },
+      "throughputOps": {
+        "mean": 4462.383,
+        "p50": 4578.692
+      },
+      "samples": 3313,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": 26200
+    },
+    {
+      "id": "scenarios/boot.plugins@v1/n10",
+      "package": "scenarios",
+      "suite": "boot.plugins",
+      "task": "n10",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 78919.047,
+        "p50": 54881,
+        "p75": 74142.25,
+        "p99": 189031.9,
+        "mad": 9373,
+        "rme": 6.638
+      },
+      "throughputOps": {
+        "mean": 17092.071,
+        "p50": 18221.242
+      },
+      "samples": 12672,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": 14640
+    },
+    {
+      "id": "scenarios/boot.plugins@v1/n100",
+      "package": "scenarios",
+      "suite": "boot.plugins",
+      "task": "n100",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 757077.824,
+        "p50": 618626,
+        "p75": 734438,
+        "p99": 4915186.2,
+        "mad": 119437,
+        "rme": 5.093
+      },
+      "throughputOps": {
+        "mean": 1609.084,
+        "p50": 1616.486
+      },
+      "samples": 1321,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": 83552
+    },
+    {
+      "id": "scenarios/boot.plugins@v1/n500",
+      "package": "scenarios",
+      "suite": "boot.plugins",
+      "task": "n500",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 11113418.1,
+        "p50": 9073661,
+        "p75": 12678721,
+        "p99": 21807736.15,
+        "mad": 2133100,
+        "rme": 7.523
+      },
+      "throughputOps": {
+        "mean": 104.247,
+        "p50": 110.209
+      },
+      "samples": 90,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": 301928
+    },
+    {
+      "id": "scenarios/boot.scan@v1/cold-0",
+      "package": "scenarios",
+      "suite": "boot.scan",
+      "task": "cold-0",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 111052886.016,
+        "p50": 109963866,
+        "p75": 128272560.75,
+        "p99": 168559189.21,
+        "mad": 5760744,
+        "rme": 4.471
+      },
+      "throughputOps": {
+        "mean": 9.454,
+        "p50": 9.094
+      },
+      "samples": 64,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/boot.scan@v1/cold-50",
+      "package": "scenarios",
+      "suite": "boot.scan",
+      "task": "cold-50",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 122715959.328,
+        "p50": 124190490.5,
+        "p75": 136373974.75,
+        "p99": 167131277.92,
+        "mad": 9278191,
+        "rme": 3.01
+      },
+      "throughputOps": {
+        "mean": 8.382,
+        "p50": 8.053
+      },
+      "samples": 64,
+      "baselineRatio": 1.1848,
+      "baseline": "cold-0",
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/boot.scan@v1/cold-500",
+      "package": "scenarios",
+      "suite": "boot.scan",
+      "task": "cold-500",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 184120738.531,
+        "p50": 174091552.5,
+        "p75": 207110516,
+        "p99": 273487741,
+        "mad": 7178097.5,
+        "rme": 4.843
+      },
+      "throughputOps": {
+        "mean": 5.619,
+        "p50": 5.744
+      },
+      "samples": 64,
+      "baselineRatio": 1.7875,
+      "baseline": "cold-0",
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/boot.scan@v1/warm-50",
+      "package": "scenarios",
+      "suite": "boot.scan",
+      "task": "warm-50",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 1667470.475,
+        "p50": 1447986,
+        "p75": 1743994,
+        "p99": 5961299.8,
+        "mad": 307401,
+        "rme": 5.242
+      },
+      "throughputOps": {
+        "mean": 698.394,
+        "p50": 690.614
+      },
+      "samples": 600,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    },
+    {
+      "id": "scenarios/boot.scan@v1/warm-500",
+      "package": "scenarios",
+      "suite": "boot.scan",
+      "task": "warm-500",
+      "tier": "app",
+      "latencyNs": {
+        "mean": 7306423.555,
+        "p50": 6798997,
+        "p75": 8367527.5,
+        "p99": 19361051.4,
+        "mad": 977257,
+        "rme": 6.625
+      },
+      "throughputOps": {
+        "mean": 151.279,
+        "p50": 147.081
+      },
+      "samples": 137,
+      "baselineRatio": null,
+      "baseline": null,
+      "heapBytes": null
+    }
+  ]
+}

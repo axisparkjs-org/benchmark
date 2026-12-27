@@ -1,7 +1,8 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-20T17-03-04Z",
+  "updatedAt": "2026-12-27T13-14-34Z",
   "releases": [
+    "1.7.0",
     "1.6.1",
     "1.6.0",
     "1.5.1",
@@ -22,6 +23,15 @@
     }
   ],
   "results": [
+    {
+      "version": "1.7.0",
+      "node": 24,
+      "fingerprint": "gh-ubuntu-24.04-4cpu",
+      "kind": "release",
+      "runId": "2026-12-27T13-14-34Z",
+      "file": "1.7.0/node-24.json",
+      "tasks": 145
+    },
     {
       "version": "1.6.1",
       "node": 24,
